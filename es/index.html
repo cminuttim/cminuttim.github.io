@@ -9,13 +9,26 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="../files/style.css">
+    <script src="../files/nav.js" defer></script>
   </head>
 <body>
 
-<!-- Language Switcher -->
-<div class="lang-switch">
-  <strong>ES</strong><span class="separator">|</span><a href="../">EN</a>
-</div>
+<!-- Section Menu + Language Switcher -->
+<nav class="top-nav" aria-label="Secciones">
+  <div class="top-nav-inner">
+    <a class="nav-brand" href="#">Carlos Minutti</a>
+    <div class="nav-links">
+      <a href="#biography" title="Biograf&iacute;a"><i class="fa fa-user-o"></i><span>Biograf&iacute;a</span></a>
+      <a href="#selected" title="Publicaciones Destacadas"><i class="fa fa-star-o"></i><span>Destacadas</span></a>
+      <a href="#publications" title="Publicaciones"><i class="fa fa-file-text-o"></i><span>Publicaciones</span></a>
+      <a href="#conferences" title="Conferencias Internacionales"><i class="fa fa-bar-chart"></i><span>Conferencias</span></a>
+      <a href="#awards" title="Premios y Distinciones"><i class="fa fa-trophy"></i><span>Premios</span></a>
+    </div>
+    <div class="lang-switch">
+      <strong>ES</strong><span class="separator">|</span><a href="../">EN</a>
+    </div>
+  </div>
+</nav>
 
 <!-- Page Container -->
 <div class="w3-content w3-margin-top" style="max-width:1400px;">
@@ -34,14 +47,16 @@
           </div>
         </div>
         <div class="profile-info">
-          <p><i class="fa fa-briefcase fa-fw"></i>Investigador / Cient&iacute;fico de Datos</p>
-          <p><i class="fa fa-envelope fa-fw"></i>cminutti@data-fusionlab.com</p>
+          <p><i class="fa fa-briefcase fa-fw"></i>Investigador y Profesor, INFOTEC</p>
+          <p><i class="fa fa-flask fa-fw"></i>Investigador / Cient&iacute;fico de Datos</p>
+          <p><i class="fa fa-envelope fa-fw"></i><a href="mailto:cminutti@data-fusionlab.com">cminutti@data-fusionlab.com</a></p>
           <p><i class="fa fa-graduation-cap fa-fw"></i><a href="https://scholar.google.com/citations?user=wPweiiEAAAAJ">Google Scholar</a></p>
+          <p><i class="fa fa-id-card-o fa-fw"></i><a href="https://orcid.org/0000-0002-4002-0773">ORCID</a></p>
           <p><i class="fa fa-linkedin fa-fw"></i><a href="https://www.linkedin.com/in/carlos-minutti/">LinkedIn</a></p>
           <p><i class="fa fa-github fa-fw"></i><a href="https://github.com/cminuttim">GitHub</a></p>
           <p><i class="fa fa-globe fa-fw"></i><a href="https://data-fusionlab.com">Consultor&iacute;a</a></p>
           <p><i class="fa fa-stethoscope fa-fw"></i><a href="https://cminuttim.github.io/PumaMedNet-CXR/">PumaMedNet-CXR</a></p>
-          <p><i class="fa fa-file-pdf-o fa-fw"></i><a href="../files/cv-minutti.pdf">CV</a></p>
+          <p><i class="fa fa-file-pdf-o fa-fw"></i><a href="../files/cv-minutti-2026-es.pdf">CV</a></p>
         </div>
       </div><br>
 
@@ -52,28 +67,28 @@
     <div class="w3-twothird">
 
       <!-- Biography -->
-      <div class="section-card">
+      <div class="section-card" id="biography">
         <div class="section-header">
           <i class="fa fa-user-o"></i>
           <h2>Biograf&iacute;a</h2>
         </div>
         <div class="section-body">
           <p>
-          Investigador en inteligencia artificial y ciencia de datos, con licenciatura en Estadística por la Universidad Autónoma Chapingo, maestría en Matemáticas y doctorado en Ciencias de la Computación por la Universidad Nacional Autónoma de México. Realizó una estancia de investigación en la University of Waterloo a través del programa Emerging Leaders in the Americas.
+          Carlos Minutti es investigador en inteligencia artificial y ciencia de datos y actualmente Investigador y Profesor en INFOTEC, donde imparte cursos y dirige tesis en los programas de Maestría y Doctorado en Ciencia de Datos. Cuenta con licenciatura en Estadística por la Universidad Autónoma Chapingo, maestría en Ciencias Matemáticas y doctorado en Ciencia e Ingeniería de la Computación por la Universidad Nacional Autónoma de México (UNAM). Realizó una estancia de investigación en la University of Waterloo a través del programa Emerging Leaders in the Americas.
           </p>
-          
+
           <p>
-          Es miembro del Sistema Nacional de Investigadores de México y cuenta con reconocimientos nacionales e internacionales, entre ellos el premio de la Asociación Mexicana de Estadística a la segunda mejor tesis de maestría, el primer lugar en el Best Paper Award de MICAI 2023, el tercer lugar en el Premio de Investigación AFIRME–UNAM 2024, y el reconocimiento como Top 10 Proof of Concept en el programa “Acelerando México con Inteligencia Artificial” de Intel 2025. Adicionalmente, ha obtenido primeros y segundos lugares en competencias internacionales de ciencia de datos e inteligencia artificial, incluyendo IJCNN 2025 e IberLEF 2025.
+          Es miembro del Sistema Nacional de Investigadoras e Investigadores (SNII) y cuenta con reconocimientos nacionales e internacionales, entre ellos el premio de la Asociación Mexicana de Estadística a la segunda mejor tesis de maestría, el primer lugar en el Best Paper Award de MICAI 2023, el tercer lugar en el Premio de Investigación AFIRME-FUNAM 2024, el reconocimiento como Top 10 Proof of Concept en el programa “Acelerando México con Inteligencia Artificial” de Intel 2025 y el Premio al Mejor Artículo en el Congreso CORE 2026. En competencias internacionales ha obtenido el primer lugar en IJCNN 2025 y en la tarea de traducción de lengua de señas MSLG-SPA 2026, así como el segundo lugar en las tareas Rest-Mex 2025 y 2026 de IberLEF.
           </p>
-          
+
           <p>
-          Ha realizado estancias posdoctorales en el Instituto Politécnico Nacional y en la Universidad Nacional Autónoma de México, además de desempeñarse como consultor en ciencia de datos y asociado de investigación en iniciativas colaborativas de inteligencia artificial.
+          Realizó estancias posdoctorales en el Instituto Politécnico Nacional y en la Universidad Nacional Autónoma de México, y se ha desempeñado como consultor en ciencia de datos y asociado de investigación en iniciativas colaborativas de inteligencia artificial. Su investigación actual se centra en la IA generativa explicable para imágenes médicas, la salud ambiental y los modelos de lenguaje.
           </p>
         </div>
       </div>
 
       <!-- Selected Publications -->
-      <div class="section-card">
+      <div class="section-card" id="selected">
         <div class="section-header">
           <i class="fa fa-star-o"></i>
           <h2>Publicaciones Destacadas</h2>
@@ -81,13 +96,25 @@
 
         <div class="pub-featured">
           <div class="pub-featured-text">
-            <h5>Contaminaci&oacute;n del Aire, Estatus Socioecon&oacute;mico y Hospitalizaciones Evitables: Un An&aacute;lisis Multifac&eacute;tico</h5>
-            <h6>Mathematical and Computational Applications</h6>
-            <p>Este estudio investiga los efectos combinados de la contaminaci&oacute;n del aire y los factores socioecon&oacute;micos sobre la incidencia y gravedad de enfermedades, abordando vac&iacute;os en investigaciones previas que a menudo analizaban estos factores por separado. Utilizando datos de 86,170 hospitalizaciones en la Ciudad de M&eacute;xico (2015&ndash;2019), empleamos m&eacute;todos estad&iacute;sticos multivariados (ACP y an&aacute;lisis factorial) para construir medidas compuestas de estatus social y econ&oacute;mico y agrupar contaminantes correlacionados. Modelos de regresi&oacute;n log&iacute;stica y binomial negativa evaluaron sus asociaciones con el riesgo y frecuencia de hospitalizaci&oacute;n. Los resultados mostraron que el estatus econ&oacute;mico influy&oacute; significativamente en las complicaciones de diabetes, mientras que los factores sociales afectaron enfermedades relacionadas con la atenci&oacute;n prenatal y la hipertensi&oacute;n. El grupo <span style="white-space: nowrap;">PM<sub>10</sub>&ndash;PM<sub>2.5</sub>&ndash;CO</span> aument&oacute; la incidencia de asma, influenza y epilepsia, mientras que <span style="white-space: nowrap;">NO<sub>2</sub>&ndash;NO<sub>x</sub></span> impact&oacute; la gravedad de complicaciones de diabetes e influenza.</p>
+            <h5>Ajuste Fino con LoRA, Prompting de LLM de Frontera y Modelos Base Codificador-Decodificador para la Traducci&oacute;n Bidireccional de Glosas de Lengua de Se&ntilde;as con Pocos Recursos</h5>
+            <h6>CEUR Workshop Proceedings (IberLEF 2026)</h6>
+            <p>La traducci&oacute;n bidireccional entre glosas de lengua de se&ntilde;as y lengua hablada es un problema inherentemente de pocos recursos: los corpus paralelos rara vez superan unos cuantos miles de pares, y muchos pares de lenguas carecen por completo de recursos curados. Comparamos tres familias de enfoques que reutilizan conocimiento externo de distintas maneras: un modelo base compacto codificador-decodificador, el prompting de LLM comerciales de frontera (Gemini 3 Pro, Claude Opus 4.5) y el ajuste fino eficiente en par&aacute;metros con LoRA de un LLM de pesos abiertos de 9B cuantizado a 8 bits, entrenado conjuntamente en ambas direcciones con un curr&iacute;culo de dos fases que primero se calienta con un corpus externo m&aacute;s amplio y despu&eacute;s se especializa en los datos curados de la competencia, con destilaci&oacute;n opcional a partir de las predicciones de los LLM de frontera. Tambi&eacute;n presentamos un evaluador de calidad de traducci&oacute;n interpretable y sin referencias, usado para ordenar modelos candidatos cuando las referencias oficiales no est&aacute;n disponibles. En la tarea MSLG-SPA 2026, que ofrece solo 490 pares de oraciones paralelas, nuestro sistema (equipo AxoloTux) obtuvo el primer lugar general, el primero en SPA&rarr;MSLG y el segundo en MSLG&rarr;SPA. Los LLM de frontera con prompting no resultaron intercambiables en pares de lenguas con pocos recursos; con la m&eacute;trica COMET, nuestros seis env&iacute;os quedaron en el quinto superior de la clasificaci&oacute;n, y un modelo local ajustado sin destilaci&oacute;n super&oacute; a un modelo de frontera con prompting pese a ser &oacute;rdenes de magnitud m&aacute;s peque&ntilde;o.</p>
           </div>
           <div class="pub-featured-images">
-            <a href="https://www.mdpi.com/2297-8747/30/4/69"><img src="../files/diabetes.png" alt="An&aacute;lisis de hospitalizaciones por diabetes"></a>
-            <a href="https://www.mdpi.com/2297-8747/30/4/69"><img src="../files/pca.png" alt="An&aacute;lisis ACP de contaminaci&oacute;n y factores socioecon&oacute;micos"></a>
+            <a href="https://ceur-ws.org/Vol-4273/MSLG-SPA2026_paper1.pdf"><img src="../files/mslg_spa_cdf.png" alt="Distribuci&oacute;n de puntajes MSLG a espa&ntilde;ol con los env&iacute;os de AxoloTux"></a>
+            <a href="https://ceur-ws.org/Vol-4273/MSLG-SPA2026_paper1.pdf"><img src="../files/spa_mslg_cdf.png" alt="Distribuci&oacute;n de puntajes espa&ntilde;ol a MSLG con los env&iacute;os de AxoloTux"></a>
+          </div>
+        </div>
+
+        <div class="pub-featured">
+          <div class="pub-featured-text">
+            <h5>Contaminaci&oacute;n del Aire, Estatus Socioecon&oacute;mico y Hospitalizaciones Evitables: Un An&aacute;lisis Multifac&eacute;tico</h5>
+            <h6>Mathematical and Computational Applications</h6>
+            <p>Este estudio investiga los efectos combinados de la contaminaci&oacute;n del aire y los factores socioecon&oacute;micos sobre la incidencia y gravedad de enfermedades, abordando vac&iacute;os en investigaciones previas que a menudo analizaban estos factores por separado. Utilizando datos de 86,170 hospitalizaciones en la Ciudad de M&eacute;xico (2015&ndash;2019), empleamos m&eacute;todos estad&iacute;sticos multivariados (ACP y an&aacute;lisis factorial) para construir medidas compuestas de estatus social y econ&oacute;mico y agrupar contaminantes correlacionados. Modelos de regresi&oacute;n log&iacute;stica y binomial negativa evaluaron sus asociaciones con el riesgo y frecuencia de hospitalizaci&oacute;n. Los resultados mostraron que el estatus econ&oacute;mico influy&oacute; significativamente en las complicaciones de diabetes, mientras que los factores sociales afectaron enfermedades relacionadas con la atenci&oacute;n prenatal y la hipertensi&oacute;n. El grupo <span style="white-space: nowrap;">PM<sub>10</sub>&ndash;PM<sub>2.5</sub>&ndash;CO</span> aument&oacute; la incidencia de asma, influenza y epilepsia, mientras que <span style="white-space: nowrap;">NO<sub>2</sub>&ndash;NO<sub>x</sub></span> impact&oacute; la gravedad de complicaciones de diabetes e influenza. Tambi&eacute;n se identificaron efectos no lineales e interacciones (por ejemplo, edad y peso), lo que subraya la necesidad de an&aacute;lisis integrados en la investigaci&oacute;n en salud ambiental.</p>
+          </div>
+          <div class="pub-featured-images">
+            <a href="https://doi.org/10.3390/mca30040069"><img src="../files/diabetes.png" alt="An&aacute;lisis de hospitalizaciones por diabetes"></a>
+            <a href="https://doi.org/10.3390/mca30040069"><img src="../files/pca.png" alt="An&aacute;lisis ACP de contaminaci&oacute;n y factores socioecon&oacute;micos"></a>
           </div>
         </div>
 
@@ -95,7 +122,7 @@
           <div class="pub-featured-text">
             <h5>Mejora de la interpretabilidad y control de sesgos en modelos de aprendizaje profundo para an&aacute;lisis de im&aacute;genes m&eacute;dicas usando IA generativa</h5>
             <h6>Proceedings of SPIE</h6>
-            <p>La explicabilidad y mitigaci&oacute;n de sesgos son aspectos cruciales de los modelos de aprendizaje profundo (DL) para el an&aacute;lisis de im&aacute;genes m&eacute;dicas. La IA generativa, particularmente los autoencoders, puede mejorar la explicabilidad analizando el espacio latente para identificar y controlar variables que contribuyen a sesgos. Al manipular el espacio latente, los sesgos pueden mitigarse en la capa de clasificaci&oacute;n. Adem&aacute;s, el espacio latente puede visualizarse para proporcionar una comprensi&oacute;n m&aacute;s intuitiva del proceso de toma de decisiones del modelo. En nuestro trabajo, demostramos c&oacute;mo el enfoque propuesto mejora la explicabilidad del proceso de toma de decisiones, superando las capacidades de m&eacute;todos tradicionales como Grad-Cam. Nuestro enfoque identifica y mitiga sesgos de manera directa, sin necesidad de reentrenamiento del modelo o modificaci&oacute;n del conjunto de datos.</p>
+            <p>La explicabilidad y mitigaci&oacute;n de sesgos son aspectos cruciales de los modelos de aprendizaje profundo (DL) para el an&aacute;lisis de im&aacute;genes m&eacute;dicas. La IA generativa, particularmente los autoencoders, puede mejorar la explicabilidad analizando el espacio latente para identificar y controlar variables que contribuyen a sesgos. Al manipular el espacio latente, los sesgos pueden mitigarse en la capa de clasificaci&oacute;n. Adem&aacute;s, el espacio latente puede visualizarse para proporcionar una comprensi&oacute;n m&aacute;s intuitiva del proceso de toma de decisiones del modelo. En nuestro trabajo, demostramos c&oacute;mo el enfoque propuesto mejora la explicabilidad del proceso de toma de decisiones, superando las capacidades de m&eacute;todos tradicionales como Grad-Cam. Nuestro enfoque identifica y mitiga sesgos de manera directa, sin necesidad de reentrenamiento del modelo o modificaci&oacute;n del conjunto de datos, mostrando que la IA generativa puede desempe&ntilde;ar un papel fundamental para enfrentar los retos de explicabilidad y mitigaci&oacute;n de sesgos, aumentando la confiabilidad y la utilidad cl&iacute;nica de las herramientas de an&aacute;lisis de im&aacute;genes m&eacute;dicas basadas en DL.</p>
           </div>
           <div class="pub-featured-images">
             <a href="https://doi.org/10.1117/12.3022263"><img src="../files/brain_vae_1.png" alt="Visualizaci&oacute;n de an&aacute;lisis cerebral VAE"></a>
@@ -106,20 +133,20 @@
         <div class="pub-featured">
           <div class="pub-featured-text">
             <h5>PumaMedNet-CXR: Una Inteligencia Artificial Generativa Explicable para el An&aacute;lisis y Clasificaci&oacute;n de Im&aacute;genes de Rayos X de T&oacute;rax</h5>
-            <h6>Lecture Notes in Computer Science</h6>
-            <p>En este art&iacute;culo presentamos PumaMedNet-CXR, una IA generativa dise&ntilde;ada para la clasificaci&oacute;n de im&aacute;genes m&eacute;dicas, con &eacute;nfasis espec&iacute;fico en im&aacute;genes de rayos X de t&oacute;rax (CXR). El modelo corrige eficazmente defectos comunes en im&aacute;genes CXR, ofrece mejor explicabilidad, permitiendo una comprensi&oacute;n m&aacute;s profunda de su proceso de toma de decisiones. Al analizar su espacio latente, podemos identificar y mitigar sesgos, asegurando un modelo m&aacute;s confiable y transparente. Notablemente, PumaMedNet-CXR logra un rendimiento comparable al de modelos preentrenados m&aacute;s grandes mediante aprendizaje por transferencia, convirti&eacute;ndolo en una herramienta prometedora para el an&aacute;lisis de im&aacute;genes m&eacute;dicas.</p>
+            <h6>Computaci&oacute;n y Sistemas</h6>
+            <p>En este art&iacute;culo presentamos PumaMedNet-CXR, una IA generativa dise&ntilde;ada para la clasificaci&oacute;n de im&aacute;genes m&eacute;dicas, con &eacute;nfasis espec&iacute;fico en im&aacute;genes de rayos X de t&oacute;rax (CXR). El modelo corrige eficazmente defectos comunes en im&aacute;genes CXR, ofrece mejor explicabilidad, permitiendo una comprensi&oacute;n m&aacute;s profunda de su proceso de toma de decisiones. Al analizar su espacio latente, podemos identificar y mitigar sesgos, asegurando un modelo m&aacute;s confiable y transparente. Notablemente, PumaMedNet-CXR logra un rendimiento comparable al de modelos preentrenados m&aacute;s grandes mediante aprendizaje por transferencia, convirti&eacute;ndolo en una herramienta prometedora para el an&aacute;lisis de im&aacute;genes m&eacute;dicas. Su arquitectura altamente eficiente basada en autoencoders, junto con sus capacidades de explicabilidad y mitigaci&oacute;n de sesgos, le otorgan un potencial significativo para avanzar en la comprensi&oacute;n y el an&aacute;lisis de im&aacute;genes m&eacute;dicas.</p>
           </div>
           <div class="pub-featured-images">
-            <a href="https://link.springer.com/chapter/10.1007/978-3-031-47640-2_18"><img src="https://media.springernature.com/full/springer-static/image/chp%3A10.1007%2F978-3-031-47640-2_18/MediaObjects/556477_1_En_18_Fig1_HTML.png" alt="Arquitectura de PumaMedNet-CXR"></a>
-            <a href="https://link.springer.com/chapter/10.1007/978-3-031-47640-2_18"><img src="https://media.springernature.com/full/springer-static/image/chp%3A10.1007%2F978-3-031-47640-2_18/MediaObjects/556477_1_En_18_Fig6_HTML.png" alt="Resultados de PumaMedNet-CXR"></a>
+            <a href="https://doi.org/10.13053/cys-27-4-4777"><img src="../files/pumamednet_fig1.png" alt="Arquitectura de PumaMedNet-CXR"></a>
+            <a href="https://doi.org/10.13053/cys-27-4-4777"><img src="../files/pumamednet_fig6.png" alt="Resultados de PumaMedNet-CXR"></a>
           </div>
         </div>
 
         <div class="pub-featured">
           <div class="pub-featured-text">
             <h5>Exploraci&oacute;n de efectos no lineales de la contaminaci&oacute;n del aire en admisiones hospitalarias por enfermedad usando m&aacute;quinas de gradient boosting</h5>
-            <h6>IEEE</h6>
-            <p>La contaminaci&oacute;n del aire se ha vinculado con mortalidad prematura y reducci&oacute;n de la esperanza de vida, con efectos agudos y cr&oacute;nicos en la salud humana. Estos efectos pueden ser dif&iacute;ciles de medir debido a posibles interacciones y relaciones no lineales con otras variables como edad, peso, sexo y estatus socioecon&oacute;mico. Las relaciones multidimensionales son dif&iacute;ciles de modelar usando m&eacute;todos estad&iacute;sticos convencionales. Sin embargo, las t&eacute;cnicas modernas de aprendizaje autom&aacute;tico han sido bastante exitosas en este dominio. En este estudio, se utilizan &aacute;rboles de regresi&oacute;n de gradient boosting para predecir la severidad/mortalidad de las principales causas de hospitalizaci&oacute;n en la Ciudad de M&eacute;xico para 91,964 pacientes durante los a&ntilde;os 2015&ndash;2020 para medir el impacto de diferentes contaminantes del aire.</p>
+            <h6>International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)</h6>
+            <p>La contaminaci&oacute;n del aire se ha vinculado con mortalidad prematura y reducci&oacute;n de la esperanza de vida, con efectos agudos y cr&oacute;nicos en la salud humana. Estos efectos pueden ser dif&iacute;ciles de medir debido a posibles interacciones y relaciones no lineales con otras variables como edad, peso, sexo y estatus socioecon&oacute;mico. Las relaciones multidimensionales son dif&iacute;ciles de modelar usando m&eacute;todos estad&iacute;sticos convencionales. Sin embargo, las t&eacute;cnicas modernas de aprendizaje autom&aacute;tico han sido bastante exitosas en este dominio. En este estudio, se utilizan &aacute;rboles de regresi&oacute;n de gradient boosting para predecir la severidad/mortalidad de las principales causas de hospitalizaci&oacute;n en la Ciudad de M&eacute;xico para 91,964 pacientes durante los a&ntilde;os 2015&ndash;2020 para medir el impacto de diferentes contaminantes del aire. Los resultados muestran m&uacute;ltiples relaciones no lineales y un efecto significativo de los contaminantes del aire en algunas de las enfermedades m&aacute;s prevalentes.</p>
           </div>
           <div class="pub-featured-images">
             <a href="https://doi.org/10.1109/CCE56709.2022.9976027"><img src="../files/minut4-p6-minut-large.gif" alt="Visualizaci&oacute;n de efectos no lineales de contaminaci&oacute;n"></a>
@@ -132,19 +159,19 @@
             <h5>Un Modelo H&iacute;brido para la Predicci&oacute;n de Concentraciones de Contaminantes del Aire, Basado en T&eacute;cnicas Estad&iacute;sticas y de Aprendizaje Autom&aacute;tico</h5>
             <h6>Lecture Notes in Computer Science</h6>
             <p>En las grandes ciudades, la salud de los habitantes y las concentraciones de part&iacute;culas menores a 10 y 2.5 &mu;m as&iacute; como el ozono est&aacute;n relacionados, haciendo &uacute;til su predicci&oacute;n para el gobierno y los ciudadanos. La Ciudad de M&eacute;xico cuenta con un sistema de pron&oacute;stico de calidad del aire, que presenta un pron&oacute;stico por contaminante a nivel horario y por zona geogr&aacute;fica, pero solo es v&aacute;lido para las pr&oacute;ximas 24 horas.</p>
-            <p>Para generar predicciones a un plazo m&aacute;s largo, se necesitan m&eacute;todos sofisticados, pero t&eacute;cnicas altamente automatizadas como el aprendizaje profundo requieren una gran cantidad de datos, que no est&aacute;n disponibles para este problema. Por lo tanto, se crea un conjunto de variables predictoras para alimentar y probar diferentes m&eacute;todos de Aprendizaje Autom&aacute;tico (AA), y determinar qu&eacute; caracter&iacute;sticas de estos m&eacute;todos son esenciales para la predicci&oacute;n de diferentes concentraciones de contaminantes.</p>
+            <p>Para generar predicciones a un plazo m&aacute;s largo, se necesitan m&eacute;todos sofisticados, pero t&eacute;cnicas altamente automatizadas como el aprendizaje profundo requieren una gran cantidad de datos, que no est&aacute;n disponibles para este problema. Por lo tanto, se crea un conjunto de variables predictoras para alimentar y probar diferentes m&eacute;todos de Aprendizaje Autom&aacute;tico (AA), y determinar qu&eacute; caracter&iacute;sticas de estos m&eacute;todos son esenciales para la predicci&oacute;n de diferentes concentraciones de contaminantes, con el fin de desarrollar un modelo h&iacute;brido ad hoc que incluya caracter&iacute;sticas de AA pero que permita cierto nivel de explicabilidad, a diferencia de lo que ocurrir&iacute;a con m&eacute;todos como las redes neuronales.</p>
             <p>En este trabajo presentamos un modelo h&iacute;brido de predicci&oacute;n utilizando diferentes m&eacute;todos estad&iacute;sticos y t&eacute;cnicas de AA, que permiten estimar la concentraci&oacute;n de los tres principales contaminantes del aire de la Ciudad de M&eacute;xico con dos semanas de anticipaci&oacute;n. Se presentan y comparan los resultados de los diferentes modelos, siendo el modelo h&iacute;brido el que mejor predice los casos extremos.</p>
           </div>
           <div class="pub-featured-images">
-            <a href="https://link.springer.com/chapter/10.1007/978-3-030-89820-5_21"><img src="https://media.springernature.com/full/springer-static/image/chp%3A10.1007%2F978-3-030-89820-5_21/MediaObjects/523088_1_En_21_Fig5_HTML.png?as=webp" alt="Resultados del modelo de predicci&oacute;n de contaminantes"></a>
-            <a href="https://link.springer.com/chapter/10.1007/978-3-030-89820-5_21"><img src="https://media.springernature.com/full/springer-static/image/chp%3A10.1007%2F978-3-030-89820-5_21/MediaObjects/523088_1_En_21_Fig1_HTML.png" alt="Arquitectura del modelo h&iacute;brido"></a>
-            <a href="https://link.springer.com/chapter/10.1007/978-3-030-89820-5_21"><img src="https://media.springernature.com/full/springer-static/image/chp%3A10.1007%2F978-3-030-89820-5_21/MediaObjects/523088_1_En_21_Fig3_HTML.png?as=webp" alt="Predicciones de concentraci&oacute;n de contaminantes"></a>
+            <a href="https://doi.org/10.1007/978-3-030-89820-5_21"><img src="../files/hybrid_fig5.png" alt="Resultados del modelo de predicci&oacute;n de contaminantes"></a>
+            <a href="https://doi.org/10.1007/978-3-030-89820-5_21"><img src="../files/hybrid_fig1.png" alt="Arquitectura del modelo h&iacute;brido"></a>
+            <a href="https://doi.org/10.1007/978-3-030-89820-5_21"><img src="../files/hybrid_fig3.png" alt="Predicciones de concentraci&oacute;n de contaminantes"></a>
           </div>
         </div>
       </div>
 
       <!-- Publications -->
-      <div class="section-card">
+      <div class="section-card" id="publications">
         <div class="section-header">
           <i class="fa fa-file-text-o"></i>
           <h2>Publicaciones</h2>
@@ -152,89 +179,89 @@
         <div class="pub-list">
           <ol>
             <li class="pub-entry">
-              "Semantic Drift and Stability in Generative Pipelines for Software Requirements Engineering Using Small Language Models". L&oacute;pez-Cerda, A., Medina, D. A., <b>Minutti-Martinez, C.</b> <br><i>2026 LII Latin American Computer Conference (CLEI)</i>, IEEE, pp. 1-10, (2026). doi: <a href="https://doi.org/10.1109/CLEI71791.2026.11808776">10.1109/CLEI71791.2026.11808776</a>.
-            </li>            
-            <li class="pub-entry">
-              "Generating Useful Synthetic Text with Local LLMs and Data Valuation: A Study on Spanish Tourism Reviews". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026), CEUR Workshop Proceedings</i>, 4273. Le&oacute;n, Spain. (2026). <a href="https://ceur-ws.org/Vol-4273/RestMex2026_paper6.pdf">url</a>.
+              "Semantic Drift and Stability in Generative Pipelines for Software Requirements Engineering Using Small Language Models". L&oacute;pez-Cerda, A., Medina, D. A., <b>Minutti-Martinez, C.</b> <br><i>2026 LII Latin American Computer Conference (CLEI)</i>, IEEE, pp. 1&ndash;10 (2026). doi: <a href="https://doi.org/10.1109/CLEI71791.2026.11808776">10.1109/CLEI71791.2026.11808776</a>
             </li>
             <li class="pub-entry">
-              "Item-Level Score Prediction and Therapeutic Response Selection in Spanish Mental Health Dialogues". <b>Minutti-Martinez, C.</b> <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026), CEUR Workshop Proceedings</i>, 4273. Le&oacute;n, Spain. (2026). <a href="https://ceur-ws.org/Vol-4273/MentalRiskES2026_paper10.pdf">url</a>.
+              "Generating Useful Synthetic Text with Local LLMs and Data Valuation: A Study on Spanish Tourism Reviews". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026), CEUR Workshop Proceedings</i>, vol. 4273, Le&oacute;n, Espa&ntilde;a (2026). url: <a href="https://ceur-ws.org/Vol-4273/RestMex2026_paper6.pdf">ceur-ws.org/Vol-4273</a>
             </li>
             <li class="pub-entry">
-              "LoRA Fine-Tuning, Frontier-LLM Prompting, and Encoder-Decoder Baselines for Low-Resource Bidirectional Sign Language Gloss Translation". <b>Minutti-Martinez, C.</b>, Torres-N&aacute;jera, A., Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026), CEUR Workshop Proceedings</i>, 4273. Le&oacute;n, Spain. (2026). <a href="https://ceur-ws.org/Vol-4273/MSLG-SPA2026_paper1.pdf">url</a>.
-            </li>              
-            <li class="pub-entry">
-              "PI-XNET: Physics-informed multi-task neural networks for joint mapping of hydraulic conductivity and preferential flow paths in fractured aquifers". Muraharirao, P. C., Kambhammettu, B. V. N. P., <b>Minutti-Martinez, C.</b>, Illman, W. A., Sangamreddi, C. <br><i>Advances in Water Resources</i>, 217, 105470. (2026). doi: <a href="https://doi.org/10.1016/j.advwatres.2026.105470">10.1016/j.advwatres.2026.105470</a>.
+              "Item-Level Score Prediction and Therapeutic Response Selection in Spanish Mental Health Dialogues". <b>Minutti-Martinez, C.</b> <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026), CEUR Workshop Proceedings</i>, vol. 4273, Le&oacute;n, Espa&ntilde;a (2026). url: <a href="https://ceur-ws.org/Vol-4273/MentalRiskES2026_paper10.pdf">ceur-ws.org/Vol-4273</a>
             </li>
             <li class="pub-entry">
-              "Stress-testing medical vision models with images edited by controllable inversion algorithms". Pezzat Morales, M., Olveres-Montiel, J., Escalante-Ram&iacute;rez, B., Ramoz Diaz, R., <b>Minutti-Martinez, C.</b> <br><i>Optics, Photonics, and Digital Technologies for Imaging Applications IX, Proceedings of SPIE</i>, 14085, 140850N. (2026). doi: <a href="https://doi.org/10.1117/12.3106939">10.1117/12.3106939</a>.
+              "LoRA Fine-Tuning, Frontier-LLM Prompting, and Encoder-Decoder Baselines for Low-Resource Bidirectional Sign Language Gloss Translation". <b>Minutti-Martinez, C.</b>, Torres-N&aacute;jera, A., Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2026), CEUR Workshop Proceedings</i>, vol. 4273, Le&oacute;n, Espa&ntilde;a (2026). url: <a href="https://ceur-ws.org/Vol-4273/MSLG-SPA2026_paper1.pdf">ceur-ws.org/Vol-4273</a>
             </li>
             <li class="pub-entry">
-              "Forecasting an Emerging Market Stock Index: a Comparative Study of Classical and Deep Learning Models". Lorenzo-Landa, G., <b>Minutti-Martinez, C.</b>. <br>International Conference in Software Engineering Research and Innovation, (2025). doi: <a href="https://doi.org/10.1109/CONISOFT66928.2025.00049">10.1109/CONISOFT66928.2025.00049</a>.
+              "PI-XNET: Physics-informed multi-task neural networks for joint mapping of hydraulic conductivity and preferential flow paths in fractured aquifers". Muraharirao, P. C., Kambhammettu, B. V. N. P., <b>Minutti-Martinez, C.</b>, Illman, W. A., Sangamreddi, C. <br><i>Advances in Water Resources</i>, 217, 105470 (2026). doi: <a href="https://doi.org/10.1016/j.advwatres.2026.105470">10.1016/j.advwatres.2026.105470</a>
             </li>
             <li class="pub-entry">
-              "Multitask Analysis of Spanish Travel Reviews: Sentiment, Destination, and Topic Classification with RoBERTa and LLaMA Ensembles". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>CEUR Workshop Proceedings</i>, 4098. (2025). <a href="https://ceur-ws.org/Vol-4098/RESTMEX2025_paper2.pdf">url</a>.
+              "Stress-testing medical vision models with images edited by controllable inversion algorithms". Pezzat Morales, M., Olveres-Montiel, J., Escalante-Ram&iacute;rez, B., Ramos D&iacute;az, R., <b>Minutti-Martinez, C.</b> <br><i>Optics, Photonics, and Digital Technologies for Imaging Applications IX, Proceedings of SPIE</i>, 14085, 140850N (2026). doi: <a href="https://doi.org/10.1117/12.3106939">10.1117/12.3106939</a>
             </li>
             <li class="pub-entry">
-              "Cyclo-VGAE: Dual-Mechanism Approach to GNN Robustness Against Noisy Labels". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres-Montiel, J. <br>International Joint Conference on Neural Networks (IJCNN), Roma, Italia, IEEE, pp. 1-8, (2025). doi: <a href="https://doi.org/10.1109/IJCNN64981.2025.11227407">10.1109/IJCNN64981.2025.11227407</a>.
+              "Forecasting an Emerging Market Stock Index: a Comparative Study of Classical and Deep Learning Models". Lorenzo-Landa, G., <b>Minutti-Martinez, C.</b> <br><i>2025 13th International Conference in Software Engineering Research and Innovation (CONISOFT)</i>, IEEE, pp. 332&ndash;341 (2025). doi: <a href="https://doi.org/10.1109/CONISOFT66928.2025.00049">10.1109/CONISOFT66928.2025.00049</a>
             </li>
             <li class="pub-entry">
-              "Air Pollution, Socioeconomic Status, and Avoidable Hospitalizations: A Multifaceted Analysis". <b>Minutti-Martinez, C.</b>, Mata-Rivera, M. F., Arellano-Vazquez, M., Escalante-Ram&iacute;rez, B., &amp; Olveres, J. <br><i>Mathematical and Computational Applications</i>, 30(4), 69. (2025). <a href="https://doi.org/10.3390/mca30040069">doi:10.3390/mca30040069</a>
+              "Multitask Analysis of Spanish Travel Reviews: Sentiment, Destination, and Topic Classification with RoBERTa and LLaMA Ensembles". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2025), CEUR Workshop Proceedings</i>, vol. 4098 (2025). url: <a href="https://ceur-ws.org/Vol-4098/RESTMEX2025_paper2.pdf">ceur-ws.org/Vol-4098</a>
             </li>
             <li class="pub-entry">
-              "Dynamic Wind Condition Detection in Baja California, Mexico: A Machine Learning Approach for Improved Wind Management". Arellano-Vazquez, M., Zamora-Machado, M., Robles P&eacute;rez, M., <b>Minutti-Martinez, C.</b>, Jaramillo Salgado, M. O. <br><i>IEEE Latin America Transactions.</i>, 23(5), 387&ndash;396. (2025).
+              "Cyclo-VGAE: Dual-Mechanism Approach to GNN Robustness Against Noisy Labels". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres-Montiel, J. <br><i>2025 International Joint Conference on Neural Networks (IJCNN)</i>, Roma, Italia, IEEE, pp. 1&ndash;8 (2025). doi: <a href="https://doi.org/10.1109/IJCNN64981.2025.11227407">10.1109/IJCNN64981.2025.11227407</a>
             </li>
             <li class="pub-entry">
-              "Air Pollution, Socioeconomic Status, and Avoidable Hospitalizations in Mexico City: A Multifaceted Analysis". <b>Minutti-Martinez, C.</b>, Mata-Rivera, M., Arellano-Vazquez, M., Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Lecture Notes in Computer Science. Springer, Cham.</i> (2025).
+              "Air Pollution, Socioeconomic Status, and Avoidable Hospitalizations: A Multifaceted Analysis". <b>Minutti-Martinez, C.</b>, Mata-Rivera, M. F., Arellano-Vazquez, M., Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Mathematical and Computational Applications</i>, 30(4), 69 (2025). Versi&oacute;n extendida en revista del art&iacute;culo de conferencia siguiente. doi: <a href="https://doi.org/10.3390/mca30040069">10.3390/mca30040069</a>
             </li>
             <li class="pub-entry">
-              "Unraveling the Complex Interplay Between Socioeconomic Status, Air Pollution, and Heart Disease Hospitalizations in an Urban Population". <b>Minutti, C.</b> <br><i>International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)</i>. (2024).
+              "Dynamic Wind Condition Detection in Baja California, Mexico: A Machine Learning Approach for Improved Wind Management". Arellano-Vazquez, M., Zamora-Machado, M., Robles P&eacute;rez, M., <b>Minutti-Martinez, C.</b>, Jaramillo Salgado, M. O. <br><i>IEEE Latin America Transactions</i>, 23(5), 387&ndash;396 (2025). doi: <a href="https://doi.org/10.1109/TLA.2025.10974369">10.1109/TLA.2025.10974369</a>
             </li>
             <li class="pub-entry">
-              "A comprehensive methodology for performing Continued Process Verification". Carrillo, R., <b>Minutti, C.</b>, Lagunes, P. <br><i>IEEE 37th International Symposium on Computer-Based Medical Systems</i>. (2024).
+              "Air Pollution, Socioeconomic Status, and Avoidable Hospitalizations in Mexico City: A Multifaceted Analysis". <b>Minutti-Martinez, C.</b>, Mata-Rivera, M. F., Arellano-Vazquez, M., Escalante-Ram&iacute;rez, B., Olveres, J. <br><i>Lecture Notes in Computer Science</i>, Springer, Cham, pp. 73&ndash;86 (2025). doi: <a href="https://doi.org/10.1007/978-3-031-83882-8_8">10.1007/978-3-031-83882-8_8</a>
             </li>
             <li class="pub-entry">
-              "Enhancing interpretability and bias control in deep learning models for medical image analysis using generative AI". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres-Montiel, J. <br><i>Proceedings of SPIE</i>. (2024).
+              "Unraveling the Complex Interplay Between Socioeconomic Status, Air Pollution, and Heart Disease Hospitalizations in an Urban Population". <b>Minutti-Martinez, C.</b> <br><i>21st International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)</i>, IEEE, pp. 1&ndash;6 (2024). doi: <a href="https://doi.org/10.1109/CCE62852.2024.10770866">10.1109/CCE62852.2024.10770866</a>
             </li>
             <li class="pub-entry">
-              "PumaMedNet-CXR: An Explainable Generative Artificial Intelligence for the Analysis and Classification of Chest X-Ray Images". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres-Montiel, J. <br><i>Lecture Notes in Computer Science</i>. (2023).
+              "A Comprehensive Methodology for Performing Continued Process Verification". Carrillo, R., <b>Minutti, C.</b>, Lagunes, P. <br><i>2024 IEEE 37th International Symposium on Computer-Based Medical Systems (CBMS)</i>, pp. 284&ndash;289 (2024). doi: <a href="https://doi.org/10.1109/CBMS61543.2024.00054">10.1109/CBMS61543.2024.00054</a>
             </li>
             <li class="pub-entry">
-              "Exploring nonlinear effects of air pollution on hospital admissions by disease using gradient boosting machines". <b>Minutti-Martinez, C.</b>, Galindo, A., Valdez-Gardu&ntilde;o, L. F., Mata-Rivera, M. F. <br><i>19th International Conference on Electrical Engineering, Computing Science and Automatic Control. IEEE.</i> (2022).
+              "Enhancing interpretability and bias control in deep learning models for medical image analysis using generative AI". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres-Montiel, J. <br><i>Optics, Photonics, and Digital Technologies for Imaging Applications VIII, Proceedings of SPIE</i> (2024). doi: <a href="https://doi.org/10.1117/12.3022263">10.1117/12.3022263</a>
             </li>
             <li class="pub-entry">
-              "A Hybrid Model for the Prediction of Air Pollutants Concentration, Based on Statistical and Machine Learning Techniques". <b>Minutti-Martinez, C.</b>, Arellano-V&aacute;zquez, M., Zamora-Machado, M. <br><i>Lecture Notes in Computer Science</i>. (2021).
+              "PumaMedNet-CXR: An Explainable Generative Artificial Intelligence for the Analysis and Classification of Chest X-Ray Images". <b>Minutti-Martinez, C.</b>, Escalante-Ram&iacute;rez, B., Olveres-Montiel, J. <br><i>Computaci&oacute;n y Sistemas</i>, 27(4), 909&ndash;920 (2023). doi: <a href="https://doi.org/10.13053/cys-27-4-4777">10.13053/cys-27-4-4777</a>
             </li>
             <li class="pub-entry">
-              "A New Inverse Modeling Approach for Hydraulic Conductivity Estimation Based on Gaussian Mixtures". <b>Minutti, C.</b>, Illman, W. A., Gomez, S. <br><i>Water Resources Research</i>. (2020).
+              "Exploring nonlinear effects of air pollution on hospital admissions by disease using gradient boosting machines". <b>Minutti-Martinez, C.</b>, Galindo, A., Valdez-Gardu&ntilde;o, L. F., Mata-Rivera, M. F. <br><i>19th International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)</i>, IEEE, pp. 1&ndash;6 (2022). doi: <a href="https://doi.org/10.1109/CCE56709.2022.9976027">10.1109/CCE56709.2022.9976027</a>
             </li>
             <li class="pub-entry">
-              "Automated characterization and prediction of wind conditions using gaussian mixtures". Arellano-V&aacute;zquez, M., <b>Minutti-Martinez, C.</b>, Zamora-Machado, M. <br><i>Lecture Notes in Computer Science</i>. (2020).
+              "A Hybrid Model for the Prediction of Air Pollutants Concentration, Based on Statistical and Machine Learning Techniques". <b>Minutti-Martinez, C.</b>, Arellano-V&aacute;zquez, M., Zamora-Machado, M. <br><i>Lecture Notes in Computer Science</i>, Springer, Cham, pp. 252&ndash;264 (2021). doi: <a href="https://doi.org/10.1007/978-3-030-89820-5_21">10.1007/978-3-030-89820-5_21</a>
             </li>
             <li class="pub-entry">
-              "An algorithm for hydraulic tomography based on a mixture model". <b>Minutti, C.</b>, Illman, W. A., Gomez, S. <br><i>Lecture Notes in Computer Science</i>. (2019).
+              "A New Inverse Modeling Approach for Hydraulic Conductivity Estimation Based on Gaussian Mixtures". <b>Minutti, C.</b>, Illman, W. A., Gomez, S. <br><i>Water Resources Research</i>, 56(9), e2019WR026531 (2020). doi: <a href="https://doi.org/10.1029/2019WR026531">10.1029/2019WR026531</a>
             </li>
             <li class="pub-entry">
-              "A machine-learning approach for noise reduction in parameter estimation inverse problems, applied to characterization of oil reservoirs". <b>Minutti, C.</b>, Gomez, S., Ramos, G. <br><i>Journal of Physics: Conference Series</i>. 1047 (1), 012010. (2018).
+              "Automated characterization and prediction of wind conditions using gaussian mixtures". Arellano-V&aacute;zquez, M., <b>Minutti-Martinez, C.</b>, Zamora-Machado, M. <br><i>Lecture Notes in Computer Science</i>, Springer, Cham, pp. 158&ndash;168 (2020). doi: <a href="https://doi.org/10.1007/978-3-030-60884-2_12">10.1007/978-3-030-60884-2_12</a>
             </li>
             <li class="pub-entry">
-              "A stable computation of log-derivatives from noisy drawdown data". Ramos, G., Carrera, J., G&oacute;mez, S., <b>Minutti, C.</b>, Camacho, R. <br><i>Water Resources Research</i> 53 (9), 7904-7916. (2017).
+              "An algorithm for hydraulic tomography based on a mixture model". <b>Minutti, C.</b>, Illman, W. A., Gomez, S. <br><i>Lecture Notes in Computer Science</i>, Springer, Cham, pp. 471&ndash;486 (2019). doi: <a href="https://doi.org/10.1007/978-3-030-22744-9_37">10.1007/978-3-030-22744-9_37</a>
             </li>
             <li class="pub-entry">
-              "Robust Characterization of Naturally Fractured Carbonate Reservoirs Through Sensitivity Analysis and Noise Propagation Reduction". <b>Minutti, C.</b>, Ramos, G., Gomez, S., Camacho, R., V&aacute;zquez, M., Castillo, N. <br><i>SPE Latin America and Caribbean Heavy and Extra Heavy Oil Conference</i>. (2016).
+              "A machine-learning approach for noise reduction in parameter estimation inverse problems, applied to characterization of oil reservoirs". <b>Minutti, C.</b>, Gomez, S., Ramos, G. <br><i>Journal of Physics: Conference Series</i>, 1047(1), 012010 (2018). doi: <a href="https://doi.org/10.1088/1742-6596/1047/1/012010">10.1088/1742-6596/1047/1/012010</a>
             </li>
             <li class="pub-entry">
-              "Well-Testing Characterization of Heavy-Oil Naturally Fractured Vuggy Reservoirs". Camacho Velazquez, R., Gomez, S., Vasquez-Cruz, M. A., Fuenleal, N. A., Castillo, T., Ramos, G., <b>Minutti, C.</b>, Mesejo, A., Fuentes-Cruz, G. <br><i>SPE Heavy and Extra Heavy Oil Conference: Latin America</i> (2014).
+              "A stable computation of log-derivatives from noisy drawdown data". Ramos, G., Carrera, J., G&oacute;mez, S., <b>Minutti, C.</b>, Camacho, R. <br><i>Water Resources Research</i>, 53(9), 7904&ndash;7916 (2017). doi: <a href="https://doi.org/10.1002/2017WR020811">10.1002/2017WR020811</a>
             </li>
             <li class="pub-entry">
-              "Avances en la caracterizaci&oacute;n integral de un yacimiento naturalmente fracturado vugular, el caso Ayatsil-Tekel". Camacho Vel&aacute;zquez, R., Fuenleal Mart&iacute;nez, N., Castillo Rodr&iacute;guez, T., G&oacute;mez G&oacute;mez, S., Ramos, G., <b>Minutti Mart&iacute;nez, C.</b>, V&aacute;squez Cruz, M., Mesejo, A., Fuentes Cruz, G. <br><i>Ingenier&iacute;a petrolera</i>. 54 (10), 583-601 (2014).
+              "Robust Characterization of Naturally Fractured Carbonate Reservoirs Through Sensitivity Analysis and Noise Propagation Reduction". <b>Minutti, C.</b>, Ramos, G., Gomez, S., Camacho, R., V&aacute;zquez, M., Castillo, N. <br><i>SPE Latin America and Caribbean Heavy and Extra Heavy Oil Conference</i> (2016). doi: <a href="https://doi.org/10.2118/181182-MS">10.2118/181182-MS</a>
+            </li>
+            <li class="pub-entry">
+              "Well-Testing Characterization of Heavy-Oil Naturally Fractured Vuggy Reservoirs". Camacho Velazquez, R., Gomez, S., Vasquez-Cruz, M. A., Fuenleal, N. A., Castillo, T., Ramos, G., <b>Minutti, C.</b>, Mesejo, A., Fuentes-Cruz, G. <br><i>SPE Heavy and Extra Heavy Oil Conference: Latin America</i> (2014). doi: <a href="https://doi.org/10.2118/171078-MS">10.2118/171078-MS</a>
+            </li>
+            <li class="pub-entry">
+              "Avances en la caracterizaci&oacute;n integral de un yacimiento naturalmente fracturado vugular, el caso Ayatsil-Tekel". Camacho Vel&aacute;zquez, R., Fuenleal Mart&iacute;nez, N., Castillo Rodr&iacute;guez, T., G&oacute;mez G&oacute;mez, S., Ramos, G., <b>Minutti Mart&iacute;nez, C.</b>, V&aacute;squez Cruz, M., Mesejo, A., Fuentes Cruz, G. <br><i>Ingenier&iacute;a Petrolera</i>, 54(10), 583&ndash;601 (2014).
             </li>
           </ol>
         </div>
       </div>
 
       <!-- International Conferences -->
-      <div class="section-card">
+      <div class="section-card" id="conferences">
         <div class="section-header">
           <i class="fa fa-bar-chart"></i>
           <h2>Conferencias Internacionales</h2>
@@ -242,41 +269,41 @@
         <div class="pub-list">
           <ol>
             <li class="pub-entry">
-              "Cyclo-VGAE: Dual-Mechanism Approach to GNN Robustness Against Noisy Labels". <br><i>International Joint Conference on Neural Networks 2025. Roma, Italia</i>. (2025).
+              "Cyclo-VGAE: Dual-Mechanism Approach to GNN Robustness Against Noisy Labels". <br><i>International Joint Conference on Neural Networks (IJCNN 2025)</i>, Roma, Italia (2025).
             </li>
             <li class="pub-entry">
-              "Unraveling the Complex Interplay Between Socioeconomic Status, Air Pollution, and Heart Disease Hospitalizations in an Urban Population". <br><i>2024 21st International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE). Cinvestav, Ciudad de M&eacute;xico</i>. (2024).
+              "Unraveling the Complex Interplay Between Socioeconomic Status, Air Pollution, and Heart Disease Hospitalizations in an Urban Population". <br><i>21st International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)</i>, Cinvestav, Ciudad de M&eacute;xico, M&eacute;xico (2024).
             </li>
             <li class="pub-entry">
-              "Air Pollution, Socioeconomic Status, and Avoidable Hospitalizations in Mexico City: A Multifaceted Analysis". <br><i>6th Workshop on New Trends in Computational Intelligence and Applications. INAOE, Puebla, M&eacute;xico</i>. (2024).
+              "Air Pollution, Socioeconomic Status, and Avoidable Hospitalizations in Mexico City: A Multifaceted Analysis". <br><i>6th Workshop on New Trends in Computational Intelligence and Applications (CIAPP)</i>, INAOE, Puebla, M&eacute;xico (2024).
             </li>
             <li class="pub-entry">
-              "Enhancing interpretability and bias control in deep learning models for medical image analysis using generative AI". <br><i>SPIE Photonics Europe 2024. Estrasburgo, Francia. 7-11 de abril.</i> (2024).
+              "Enhancing interpretability and bias control in deep learning models for medical image analysis using generative AI". <br><i>SPIE Photonics Europe 2024</i>, Estrasburgo, Francia, 7&ndash;11 de abril (2024).
             </li>
             <li class="pub-entry">
-              "PumaMedNet-CXR: An Explainable Denoising Autoencoder for the Analysis and Classification of Chest X-Ray Images". <br><i>22&ordf; Conferencia Internacional Mexicana de Inteligencia Artificial, 13-18 de noviembre, IIMAS-UNAM (UAEY) - UADY, M&eacute;rida, Yucat&aacute;n, M&eacute;xico.</i> (2023).
+              "PumaMedNet-CXR: An Explainable Denoising Autoencoder for the Analysis and Classification of Chest X-Ray Images". <br><i>22nd Mexican International Conference on Artificial Intelligence (MICAI)</i>, M&eacute;rida, Yucat&aacute;n, M&eacute;xico, 13&ndash;18 de noviembre (2023).
             </li>
             <li class="pub-entry">
-              "Exploring nonlinear effects of air pollution on hospital admissions by disease using gradient boosting machines". <br><i>19th International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE). Ciudad de M&eacute;xico, M&eacute;xico.</i> (2022).
+              "Exploring nonlinear effects of air pollution on hospital admissions by disease using gradient boosting machines". <br><i>19th International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)</i>, Ciudad de M&eacute;xico, M&eacute;xico (2022).
             </li>
             <li class="pub-entry">
-              "Automated Prediction of Air Pollutant Concentrations in Mexico City, Using Artificial Intelligence Methods". <br><i>20th Mexican International Conference on Artificial Intelligence. 25-30 de octubre, Ciudad de M&eacute;xico, M&eacute;xico.</i> (2021).
+              "Automated Prediction of Air Pollutant Concentrations in Mexico City, Using Artificial Intelligence Methods". <br><i>20th Mexican International Conference on Artificial Intelligence (MICAI)</i>, Ciudad de M&eacute;xico, M&eacute;xico, 25&ndash;30 de octubre (2021).
             </li>
             <li class="pub-entry">
-              "An algorithm to perform hydraulic tomography based on a mixture model". <br><i>International Conference on Computational Science. 12-14 de junio, Faro, Algarve, Portugal.</i> (2019).
+              "An algorithm to perform hydraulic tomography based on a mixture model". <br><i>International Conference on Computational Science (ICCS)</i>, Faro, Algarve, Portugal, 12&ndash;14 de junio (2019).
             </li>
             <li class="pub-entry">
-              "An approach for noise reduction in inverse problems, applied to well-test data". <br><i>9th International Conference on Inverse Problems in Engineering. 23-26 de mayo, Universidad de Waterloo, ON, Canad&aacute;.</i> (2017).
+              "An approach for noise reduction in inverse problems, applied to well-test data". <br><i>9th International Conference on Inverse Problems in Engineering (ICIPE)</i>, Universidad de Waterloo, ON, Canad&aacute;, 23&ndash;26 de mayo (2017).
             </li>
             <li class="pub-entry">
-              "A Methodology for the Characterization of Naturally Fractured-Vuggy Carbonate Reservoirs Using Statistical Methods". <br><i>Eighth International Conference "Inverse Problems: Modeling and Simulation". 23-28 de mayo, &Ouml;l&uuml;deniz, Fethiye, Turqu&iacute;a</i>. (2016).
+              "A Methodology for the Characterization of Naturally Fractured-Vuggy Carbonate Reservoirs Using Statistical Methods". <br><i>8th International Conference "Inverse Problems: Modeling and Simulation" (IPMS)</i>, &Ouml;l&uuml;deniz, Fethiye, Turqu&iacute;a, 23&ndash;28 de mayo (2016).
             </li>
           </ol>
         </div>
       </div>
 
       <!-- Awards and Distinctions -->
-      <div class="section-card">
+      <div class="section-card" id="awards">
         <div class="section-header">
           <i class="fa fa-trophy"></i>
           <h2>Premios y Distinciones</h2>
@@ -284,43 +311,46 @@
         <div class="awards-list">
           <ul>
             <li class="award-item">
-              Premio al Mejor Art&iacute;culo en el Congreso CORE 2026 (Centro de Investigaci&oacute;n en Computaci&oacute;n, Instituto Polit&eacute;cnico Nacional), por el estudio "A Comprehensive Survey of Neural Networks and Traditional Machine Learning Models for In-Hospital Mortality Prediction".
-            </li>            
-            <li class="award-item">
-              1er Lugar en la competencia de Procesamiento de Lenguaje Natural (PLN) "Bidirectional Translation between Mexican Sign Language Glosses and Spanish" (MSLG-SPA 2026) en el Iberian Languages Evaluation Forum (IberLEF) 2026.
+              <span class="award-year">2026</span>Nivel 1, Sistema Nacional de Investigadoras e Investigadores (SNII), SECIHTI. Vigente a partir de 2027.
             </li>
             <li class="award-item">
-              2&ordm; Lugar en la competencia de Procesamiento de Lenguaje Natural (PLN) "Research on Synthetic Text Modeling for Mexican Magical Towns" (Rest-Mex 2026) en el Iberian Languages Evaluation Forum (IberLEF) 2026.
+              <span class="award-year">2026</span>Premio al Mejor Art&iacute;culo, Congreso CORE 2026 (Centro de Investigaci&oacute;n en Computaci&oacute;n, Instituto Polit&eacute;cnico Nacional), por el estudio "A Comprehensive Survey of Neural Networks and Traditional Machine Learning Models for In-Hospital Mortality Prediction".
             </li>
             <li class="award-item">
-              Top 10 en el programa &ldquo;Acelerando M&eacute;xico con Inteligencia Artificial&rdquo; de Intel, edici&oacute;n 2025. (2025).
+              <span class="award-year">2026</span>1er Lugar, tarea de Procesamiento de Lenguaje Natural (PLN) "Bidirectional Translation between Mexican Sign Language Glosses and Spanish" (MSLG-SPA 2026), Iberian Languages Evaluation Forum (IberLEF 2026).
             </li>
             <li class="award-item">
-              2&ordm; Lugar en la competencia de Procesamiento de Lenguaje Natural (PLN) "Researching Sentiment Evaluation in Text for Mexican Magical Towns" (Rest-Mex 2025) en el Iberian Languages Evaluation Forum (IberLEF) 2025.
+              <span class="award-year">2026</span>2&ordm; Lugar, tarea de Procesamiento de Lenguaje Natural (PLN) "Research on Synthetic Text Modeling for Mexican Magical Towns" (Rest-Mex 2026), Iberian Languages Evaluation Forum (IberLEF 2026).
             </li>
             <li class="award-item">
-              1er Lugar en la competencia "Learning with Noisy Graph Labels" en la International Joint Conference on Neural Networks 2025 de la International Neural Network Society (INNS).
+              <span class="award-year">2025</span>Top 10, programa &ldquo;Acelerando M&eacute;xico con Inteligencia Artificial&rdquo; de Intel, edici&oacute;n 2025.
             </li>
             <li class="award-item">
-              3er Lugar en la categor&iacute;a de investigaci&oacute;n del premio AFIRME-FUNAM, que promueve y reconoce la investigaci&oacute;n cient&iacute;fica en las &aacute;reas de Ciencias F&iacute;sico-Matem&aacute;ticas e Ingenier&iacute;a, a trav&eacute;s de la Universidad Nacional Aut&oacute;noma de M&eacute;xico y el Grupo Financiero AFIRME. (2024).
+              <span class="award-year">2025</span>1er Lugar, competencia "Learning with Noisy Graph Labels", International Joint Conference on Neural Networks (IJCNN 2025), International Neural Network Society (INNS).
             </li>
             <li class="award-item">
-              Becario del programa INFOTEC-HUAWEI AI 1000 Talent Development. De 1000 participantes, el programa AI 1000 premia a los 100 mejores resultados de certificaci&oacute;n Huawei HCIA-AI con un programa de capacitaci&oacute;n de 2 semanas en IA en las instalaciones de Huawei en Hangzhou, China. (2024).
+              <span class="award-year">2025</span>2&ordm; Lugar, tarea de Procesamiento de Lenguaje Natural (PLN) "Researching Sentiment Evaluation in Text for Mexican Magical Towns" (Rest-Mex 2025), Iberian Languages Evaluation Forum (IberLEF 2025).
             </li>
             <li class="award-item">
-              1er Lugar Premio al Mejor Art&iacute;culo en la 22&ordf; Conferencia Internacional Mexicana de Inteligencia Artificial por la Sociedad Mexicana de Inteligencia Artificial. (2023).
+              <span class="award-year">2024</span>3er Lugar, categor&iacute;a de investigaci&oacute;n, Premio AFIRME-FUNAM, que promueve y reconoce la investigaci&oacute;n cient&iacute;fica en las &aacute;reas de Ciencias F&iacute;sico-Matem&aacute;ticas e Ingenier&iacute;a, otorgado por la Universidad Nacional Aut&oacute;noma de M&eacute;xico y el Grupo Financiero AFIRME.
             </li>
             <li class="award-item">
-              Miembro del Sistema Nacional de Investigadores (SNI). &Aacute;rea Interdisciplinaria. (2023).
+              <span class="award-year">2024</span>Becario, programa INFOTEC-Huawei AI 1000 Talent Development. De 1,000 participantes, el programa premia los 100 mejores resultados de la certificaci&oacute;n Huawei HCIA-AI con una capacitaci&oacute;n de 2 semanas en IA en las instalaciones de Huawei en Hangzhou, China.
             </li>
             <li class="award-item">
-              Clasificado en el top 3% (Medalla de Plata) de la competencia de Ciencia de Datos / IA "Google Smartphone Decimeter Challenge", con 810 equipos y 985 competidores de todo el mundo. (2021).
+              <span class="award-year">2023</span>1er Lugar, Premio al Mejor Art&iacute;culo, 22&ordf; Conferencia Internacional Mexicana de Inteligencia Artificial (MICAI), Sociedad Mexicana de Inteligencia Artificial.
             </li>
             <li class="award-item">
-              Becario del programa Emerging Leaders in the Americas para oportunidades de intercambio a corto plazo para estudio o investigaci&oacute;n, en Canad&aacute;. (2017).
+              <span class="award-year">2023</span>Miembro del Sistema Nacional de Investigadoras e Investigadores (SNII), Candidato, &Aacute;rea Interdisciplinaria.
             </li>
             <li class="award-item">
-              Segundo lugar por la mejor tesis de maestr&iacute;a en estad&iacute;stica. Premio nacional de la Asociaci&oacute;n Mexicana de Estad&iacute;stica (AME), Premio Francisco Aranda-Ordaz. (2016).
+              <span class="award-year">2021</span>Medalla de Plata (top 3%), competencia de Ciencia de Datos / IA "Google Smartphone Decimeter Challenge", con 810 equipos y 985 competidores de todo el mundo.
+            </li>
+            <li class="award-item">
+              <span class="award-year">2017</span>Beca del programa Emerging Leaders in the Americas, para intercambio de corto plazo de estudio o investigaci&oacute;n en Canad&aacute;.
+            </li>
+            <li class="award-item">
+              <span class="award-year">2016</span>2&ordm; Lugar, mejor tesis de maestr&iacute;a en estad&iacute;stica, Premio Nacional "Francisco Aranda-Ordaz", Asociaci&oacute;n Mexicana de Estad&iacute;stica (AME).
             </li>
           </ul>
         </div>
@@ -337,12 +367,13 @@
 
 <footer class="site-footer">
   <p>Copyright &copy; Carlos Minutti</p>
-  <p>&Uacute;ltima actualizaci&oacute;n: 02/2026</p>
+  <p>&Uacute;ltima actualizaci&oacute;n: 12/2026</p>
   <div class="footer-links">
     <a href="https://scholar.google.com/citations?user=wPweiiEAAAAJ" title="Google Scholar"><i class="fa fa-graduation-cap"></i></a>
     <a href="https://www.linkedin.com/in/carlos-minutti/" title="LinkedIn"><i class="fa fa-linkedin"></i></a>
+    <a href="https://orcid.org/0000-0002-4002-0773" title="ORCID"><i class="fa fa-id-card-o"></i></a>
     <a href="https://github.com/cminuttim" title="GitHub"><i class="fa fa-github"></i></a>
-    <a href="https://data-fusionlab.com" title="Consulting"><i class="fa fa-globe"></i></a>
+    <a href="https://data-fusionlab.com" title="Consultor&iacute;a"><i class="fa fa-globe"></i></a>
   </div>
 </footer>
 
